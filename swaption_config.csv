@@ -1,0 +1,12 @@
+param,value
+notional,100000000.0
+expiry_years,2.0
+swap_maturity_years,7.0
+fixed_rate_strike,0.055
+pay_freq_per_year,2.0
+vasicek_a,0.1
+vasicek_b,0.055
+vasicek_sigma,0.01
+n_paths,10000.0
+steps_per_year,24.0
+seed,42.0

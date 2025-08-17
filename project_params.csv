@@ -1,0 +1,15 @@
+param,value
+S0_price,100.0
+price_drift_mu_annual,0.0
+price_vol_sigma_annual,0.28
+convenience_yield_delta,0.02
+base_capacity_units,1000000.0
+variable_cost_per_unit,52.0
+fixed_opex_per_year,12.0
+capex_initial,250.0
+capex_expansion,120.0
+expansion_capacity_units,800000.0
+tax_rate,0.25
+project_horizon_years,10.0
+max_deferral_years,3.0
+risk_free_rate,0.055
